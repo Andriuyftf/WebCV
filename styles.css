@@ -190,6 +190,19 @@ article a {
   margin-top: 16px;
 }
 
+.contact-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  margin-bottom: 20px;
+}
+
+.contact-heading h2 {
+  margin-bottom: 0;
+}
+
 address {
   font-style: normal;
 }

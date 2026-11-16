@@ -47,6 +47,7 @@ export default function ContactForm() {
       <button
         type="button"
         className="lab-button lab-primary"
+        aria-haspopup="dialog"
         onClick={() => setIsOpen(true)}
       >
         Зворотний зв’язок

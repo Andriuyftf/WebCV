@@ -1,3 +1,5 @@
+import ContactForm from './ContactForm.jsx';
+
 export default function Contacts({ email, github, linkedin }) {
   const contacts = [
     {
@@ -29,9 +31,13 @@ export default function Contacts({ email, github, linkedin }) {
         06 / Зв’язок
       </p>
 
-      <h2 className="mt-3 text-2xl font-semibold text-slate-50">
-        Контакти
-      </h2>
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+        <h2 className="text-2xl font-semibold text-slate-50">
+          Контакти
+        </h2>
+
+        <ContactForm />
+      </div>
 
       {contacts.length > 0 ? (
         <address className="mt-6 not-italic">

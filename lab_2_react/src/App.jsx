@@ -8,7 +8,6 @@ import Contacts from './components/Contacts.jsx';
 import Footer from './components/Footer.jsx';
 
 import Reviews from './components/Reviews.jsx';
-import ContactForm from './components/ContactForm.jsx';
 
 import useTheme from './hooks/useTheme.js';
 import { profile } from './data/profile.js';
@@ -54,8 +53,6 @@ export default function App() {
             >
               За часом
             </button>
-
-            <ContactForm />
           </header>
 
           <main className="grid gap-6 xl:grid-cols-2">
